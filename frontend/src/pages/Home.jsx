@@ -108,7 +108,7 @@ function Hero({ site, onPlay }) {
         {site.availability && (
           <p className="hero__status">
             <i className="hero__live" /> {site.availability.status}
-            <span className="hero__where">{site.availability.location} · <LocalTime tz={site.availability.tz} /> {site.availability.tzLabel}</span>
+            {site.availability.location && <span className="hero__where">{site.availability.location} · <LocalTime tz={site.availability.tz} /> {site.availability.tzLabel}</span>}
           </p>
         )}
       </div>
