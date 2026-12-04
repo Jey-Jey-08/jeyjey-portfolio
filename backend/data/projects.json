@@ -1,0 +1,589 @@
+[
+  {
+    "slug": "capacitr",
+    "title": "Trade the News",
+    "client": "Capacitr",
+    "kind": "Client",
+    "badge": "Client work",
+    "category": "Campaign · Film · Print",
+    "format": "42s vertical film + six-ad campaign (18 statics)",
+    "role": "Creative direction, concept, scripts, copy, art direction, AI film, edit",
+    "featured": true,
+    "color": "#002B1B",
+    "cover": "/media/capacitr/still-01_kitchen.jpg",
+    "video": "/media/capacitr/capacitr-film.mp4",
+    "cardMedia": "/media/capacitr/card.mp4",
+    "summary": "A launch campaign for a trading app that shows what the news actually moves: a 42-second film and six ads built on one idea.",
+    "heroLayout": "phone",
+    "heroKicker": "Commercial film · 42s · 9:16",
+    "heroLine": "Life moves markets.",
+    "heroNote": "One ordinary man, one bad day. Every small disaster turns out to be news that moves a market, and Capacitr pings him every time. He plays it completely straight; the comedy comes from his calm.",
+    "brief": "Make traders feel the gap between hearing the news and understanding what it moves, then show that Capacitr closes it.",
+    "insight": "Traders don't lack news. They lack the link between a headline and the markets it touches.",
+    "idea": "Trade the News. On film, a bad day where every mishap is market-moving news. In print, five familiar frustrations turned into five simple images, then one ad that shows the real product.",
+    "execution": "Two full scripts written, one produced: generated shot by shot and cut through several review rounds with the founder. The statics were built as one system of palette, type and logo across three formats.",
+    "beatsLabel": "The film",
+    "beatsTitle": "Three pings and a line.",
+    "beatsText": "Each scene is a moment anyone has lived through, and each one shows the whole product in a second: the news, the market it moves, and the trade. The notification looks the same every time, so by the second ping the audience knows what's coming.",
+    "beats": [
+      {
+        "scene": "Kitchen",
+        "action": "A pipe bursts under his sink. The plumber arrives holding a copper pipe and hands him the quote.",
+        "note": "Strike halts major Chilean copper mine: long copper"
+      },
+      {
+        "scene": "Gas station",
+        "action": "“Low supply” signs over the pumps. A pickup bumps a small car out of the way for the last one.",
+        "note": "Refinery outage squeezes fuel supply: long crude oil"
+      },
+      {
+        "scene": "Sports bar",
+        "action": "The bar erupts at a home run and beer goes everywhere. He doesn't look up from his phone.",
+        "note": "Home run in the 7th, odds moving: trade the game"
+      },
+      {
+        "scene": "The line",
+        "action": "Black card: “Life moves markets.”"
+      },
+      {
+        "scene": "End card",
+        "action": "Capacitr · Trade the News, with the app store badges."
+      }
+    ],
+    "stills": [
+      "/media/capacitr/still-01_kitchen.jpg",
+      "/media/capacitr/still-02_gas_station.jpg",
+      "/media/capacitr/still-03_phone.jpg",
+      "/media/capacitr/still-04_bar.jpg",
+      "/media/capacitr/still-05_endcard.jpg"
+    ],
+    "gallery": [
+      {
+        "type": "heading",
+        "label": "The campaign in print",
+        "title": "Five frustrations. One payoff.",
+        "text": "Each of the first five ads turns one real frustration traders have with financial news into a single image that reads in a second or two. The sixth stops dramatising the problem and shows the product. All six share one palette, typeface and logo lock-up, so they read as one campaign."
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad01-ig.jpg",
+        "caption": "01 · Understanding",
+        "title": "The headline is only half the story.",
+        "text": "An iceberg of folded newspapers: the headlines sit above the water, a much bigger glowing mass of markets below. Traders rarely lack news; they lack the link to what it moves.",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad02-ig.jpg",
+        "caption": "02 · Speed",
+        "title": "News travels fast. Markets move faster.",
+        "text": "A breaking-news TV tips a line of dominoes into a rising chart, and the last ones spill out over the frame. Markets react while traders are still switching apps.",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad03-ig.jpg",
+        "caption": "03 · Clarity",
+        "title": "Less noise. More signal.",
+        "text": "A crowded board of newsprint chess pieces and one glowing green queen. More information doesn’t make the one thing that matters easier to see.",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad04-ig.jpg",
+        "caption": "04 · Judgment",
+        "title": "Not every headline deserves a trade.",
+        "text": "A hand lifts the front page to reveal what the story actually moves. A headline alone rarely justifies a trade.",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad05-ig.jpg",
+        "caption": "05 · Independence",
+        "title": "Follow the news, not the herd.",
+        "text": "A herd of cream sheep all facing one way, and one green sheep facing its own. FOMO spreads faster than reasons.",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad06-ig.jpg",
+        "caption": "06 · Product",
+        "title": "From headline to market. In one place.",
+        "text": "After five ads about the problem, the real Capacitr app on a morning table, already answering the headline with a trade.",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "heading",
+        "label": "Across formats",
+        "title": "One system, 18 statics.",
+        "text": "Every ad ships in Instagram 4:5, Square 1:1 and X 16:9, plus a motion version for feeds."
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad01-ig.jpg",
+        "caption": "Instagram · 4:5",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad01-sq.jpg",
+        "caption": "Square · 1:1",
+        "span": 2,
+        "ratio": "1/1"
+      },
+      {
+        "type": "image",
+        "src": "/media/capacitr/ad01-x.jpg",
+        "caption": "X · 16:9",
+        "span": 2,
+        "ratio": "16/9"
+      }
+    ],
+    "processTitle": "How it was made",
+    "process": [
+      {
+        "title": "Insight first",
+        "text": "Every ad and every scene starts from one real trader frustration with the news, never from a visual trick."
+      },
+      {
+        "title": "One metaphor per ad",
+        "text": "Each idea had to read in one or two seconds with no explanation: an iceberg, dominoes, chess, a lifted page, a herd."
+      },
+      {
+        "title": "Product as the payoff",
+        "text": "Five problem ads build curiosity; the sixth shows the real app answering a real headline."
+      },
+      {
+        "title": "Scripts to screen",
+        "text": "Two full screenplays, “The Ding” and “Big News”. The film grew out of “The Ding”, rewritten around copper, fuel and a sports prediction market."
+      },
+      {
+        "title": "Rounds with the founder",
+        "text": "The film went through seven review rounds to the final master. Ad 02 was reworked late to add the glowing frame and the dominoes spilling off the page."
+      }
+    ],
+    "cardPoster": "/media/capacitr/card-poster.jpg"
+  },
+  {
+    "slug": "rosabella",
+    "title": "The Slippers",
+    "client": "Rosabella Beetroot",
+    "kind": "Spec",
+    "badge": "Real brand · Spec",
+    "category": "Campaign · AI sitcom · Print",
+    "format": "64s vertical sitcom ad + three statics",
+    "role": "Concept, script, art direction, AI film, edit",
+    "featured": true,
+    "color": "#5A1238",
+    "cover": "/media/rosabella/cover.jpg",
+    "video": "/media/rosabella/rosabella-film.mp4",
+    "cardMedia": "/media/rosabella/card.mp4",
+    "cardPoster": "/media/rosabella/card-poster.jpg",
+    "summary": "A one-minute 90s sitcom ad for a beetroot supplement, then three statics built on the same idea. Fully AI, with the same two faces in every shot.",
+    "heroLayout": "phone",
+    "heroKicker": "Sitcom ad · 64s · 9:16",
+    "heroLine": "Keep up every Thursday.",
+    "heroNote": "Line-dancing night. She's ready in her boots; Earl is still in his slippers. Real dialogue, a laugh track, and the same two faces in every single shot.",
+    "brief": "Self-set: make a supplement ad people would watch for fun, then grow it into a campaign.",
+    "insight": "The woman scrolling past doesn't want a supplement. She wants to be the one still out-dancing everyone.",
+    "idea": "A 90s sitcom where the energy gap between a couple is the joke and the product is the answer. Then three statics, each with a different job.",
+    "execution": "Most AI ads look like AI because the model is guessing who the characters are, so I stopped letting it guess: the cast was locked first and held through every shot. Every claim stays inside the brand's own label, with the FDA line.",
+    "gallery": [
+      {
+        "type": "heading",
+        "label": "The campaign",
+        "title": "One video isn't a campaign.",
+        "text": "So I built three statics around the same idea. Each one has a different job."
+      },
+      {
+        "type": "image",
+        "src": "/media/rosabella/static-keep-the-beet.jpg",
+        "caption": "01 · Awareness",
+        "title": "Keep the beet.",
+        "text": "For people who've never heard of the brand. Beet rings already look like record grooves: you get it in a second, then the pun lands.",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "image",
+        "src": "/media/rosabella/static-hers-his.jpg",
+        "caption": "02 · The joke",
+        "title": "Hers. His.",
+        "text": "Her boots, worn out from dancing; his slippers, spotless. The bottle stands next to the boots, not the slippers. That's the whole ad.",
+        "span": 2,
+        "ratio": "4/5"
+      },
+      {
+        "type": "image",
+        "src": "/media/rosabella/static-fridge-note.jpg",
+        "caption": "03 · Native",
+        "title": "The fridge note",
+        "text": "The brand's best live ads are plain phone photos, so this one doesn't look like an ad. It looks like someone's kitchen.",
+        "span": 2,
+        "ratio": "4/5"
+      }
+    ],
+    "processTitle": "How it was made",
+    "process": [
+      {
+        "title": "Study the live ads",
+        "text": "Before making anything, I looked at what the brand already runs. Its best performers are plain phone photos with no product shots and no big headlines."
+      },
+      {
+        "title": "Lock the cast",
+        "text": "The two characters were fixed before a single shot was generated, so their faces, wardrobe and set stay the same for the whole minute."
+      },
+      {
+        "title": "Stop, see, answer",
+        "text": "Stop the scroll with something unexpected, let her see herself in it, and make the product the answer."
+      },
+      {
+        "title": "Stay inside the label",
+        "text": "In supplements, claims matter. Every line comes from the brand's own label, with the FDA statement on every piece."
+      }
+    ]
+  },
+  {
+    "slug": "vaultleap",
+    "title": "Your Money Is Global",
+    "client": "VaultLeap",
+    "kind": "Spec",
+    "category": "Commercial · Fintech",
+    "format": "Brand film + jingle ad + three key visuals",
+    "role": "Art direction, concept, AI film, music, edit",
+    "featured": true,
+    "color": "#1E3A5F",
+    "cover": "/media/vaultleap/cover.jpg",
+    "video": "/media/vaultleap/vaultleap-global.mp4",
+    "summary": "A film, a jingle and three posters for a fintech app, built from a story I lived: getting paid from abroad as a Nigerian freelancer.",
+    "brief": "Make global money feel personal for the people who actually earn across borders.",
+    "insight": "In 2021 I got my first international payment. The excitement lasted until the bank forms asking how and where I got the money.",
+    "idea": "Start from that feeling, not the feature list. Show the moment earning abroad stops being a hassle and starts feeling like yours.",
+    "execution": "I didn't start by asking AI for a fintech ad. I started with the art direction. Stills generated in Midjourney, animated with Hailuo H3, jingle composed with Suno, then cut and finished as film.",
+    "gallery": [
+      {
+        "type": "video",
+        "src": "/media/vaultleap/vaultleap-jingle.mp4",
+        "poster": "/media/vaultleap/jingle-poster.jpg",
+        "caption": "Jingle ad, 35s. Song made with Suno, stills in Midjourney, animated with Hailuo H3."
+      },
+      {
+        "type": "image",
+        "src": "/media/vaultleap/cashback-harvest.jpg",
+        "caption": "01 Cashback Harvest",
+        "span": 2,
+        "ratio": "3/4"
+      },
+      {
+        "type": "image",
+        "src": "/media/vaultleap/your-money-your-control.jpg",
+        "caption": "02 Your Money, Your Control",
+        "span": 2,
+        "ratio": "3/4"
+      },
+      {
+        "type": "image",
+        "src": "/media/vaultleap/business-of-one.jpg",
+        "caption": "03 You're a Business of One",
+        "span": 2,
+        "ratio": "3/4"
+      },
+      {
+        "type": "image",
+        "src": "/media/vaultleap/campaign-board.jpg",
+        "caption": "Campaign presentation board",
+        "ratio": "16/9"
+      }
+    ],
+    "badge": "Real brand · Spec · Praised by VaultLeap",
+    "response": {
+      "quote": "Your opener about your first payment from abroad is exactly why VaultLeap exists.",
+      "by": "Greg Reveret",
+      "title": "CEO, VaultLeap",
+      "url": "https://x.com/GregReveret/status/2113705684273611043"
+    }
+  },
+  {
+    "slug": "daya",
+    "title": "The Old Way vs Daya",
+    "client": "Daya",
+    "kind": "Spec",
+    "badge": "Real brand · Spec",
+    "category": "Animation · Fintech",
+    "format": "59s animated commercial + two motion pieces",
+    "role": "Concept, art direction, AI animation",
+    "featured": true,
+    "color": "#6C4FD6",
+    "cover": "/media/daya/cover.jpg",
+    "video": "/media/daya/daya-old-way.mp4",
+    "summary": "One brand, three formats: an animated commercial, a motion brand film and a vertical app promo for an African business-payments platform.",
+    "brief": "Explain what Daya changes for African businesses moving money, without a single line of jargon.",
+    "insight": "People understand a better way fastest when they see it next to the one they're stuck with.",
+    "idea": "Split the screen. On the left, the old way: running, dragging, pushing a giant dollar uphill. On the right, Daya: the same person just walks.",
+    "execution": "Format inspired by Apple's 2017 Switch to iPhone spots. Consistent 3D characters and a colour for each scene, animated with Hailuo H3.",
+    "gallery": [
+      {
+        "type": "video",
+        "src": "/media/daya/daya-motion.mp4",
+        "poster": "/media/daya/motion-poster.jpg",
+        "caption": "Motion brand film, 34s",
+        "span": 4,
+        "ratio": "16/9"
+      },
+      {
+        "type": "video",
+        "src": "/media/daya/daya-app-vertical.mp4",
+        "poster": "/media/daya/vertical-poster.jpg",
+        "caption": "Vertical app promo, 15s",
+        "span": 2,
+        "ratio": "9/16"
+      }
+    ]
+  },
+  {
+    "slug": "adidas",
+    "title": "Impossible Is Nothing",
+    "client": "adidas",
+    "kind": "Spec",
+    "badge": "Real brand · Spec",
+    "category": "Animation · Motion",
+    "format": "44s animated spot",
+    "role": "Concept, art direction, AI animation",
+    "featured": true,
+    "color": "#1F4A3D",
+    "cover": "/media/adidas/cover.jpg",
+    "video": "/media/adidas/adidas-film.mp4",
+    "cardPoster": "/media/adidas/cover.jpg",
+    "summary": "An illustrated sports film: eight sports in one graphic, paper-cut style, ending on “Impossible is nothing”.",
+    "brief": "Self-set: a brand film for adidas that feels handmade, in a category full of glossy 3D.",
+    "insight": "Every sport comes down to one gesture: the swing, the strike, the leap.",
+    "idea": "Cut between eight sports in one flat poster language of torn paper, halftone and silhouettes, with the three stripes worked into each athlete, so it plays as one film, not a montage.",
+    "execution": "Animated with Hailuo H3 in a fixed palette of black, cream, orange, green and red, with shapes that carry from one shot to the next.",
+    "gallery": []
+  },
+  {
+    "slug": "print-campaigns",
+    "title": "One Idea, One Image",
+    "client": "Casio · Louis Vuitton · Active · New Balance · Mercedes-Benz",
+    "kind": "Spec",
+    "badge": "Real brands · Spec",
+    "category": "Print · Conceptual advertising",
+    "format": "Six conceptual print ads",
+    "role": "Concept, copy, art direction",
+    "featured": true,
+    "color": "#7A1414",
+    "cover": "/media/print/cover.jpg",
+    "video": "",
+    "summary": "Six print ads, each built on a single visual idea you get in a second. Two of these series passed 69K and 97K views on X.",
+    "brief": "Self-set: take products everyone already knows and find one true thing about each that a single image can say.",
+    "insight": "The best product ads don't add anything. They show you what was already true.",
+    "idea": "One product, one visual truth, one short line. A Casio beside a tangle of chargers. A handbag that outweighs the day's clutter. A tired man plugged into a juice carton.",
+    "execution": "Concept and copy first, then image generation and retouching until the product, lighting and type read as a finished campaign.",
+    "gallery": [
+      {
+        "type": "image",
+        "src": "/media/print/casio-some-things-just-work.jpg",
+        "caption": "Casio F-91W: Some things just work",
+        "span": 2,
+        "ratio": "3/4"
+      },
+      {
+        "type": "image",
+        "src": "/media/print/lv-she-carries-the-world.jpg",
+        "caption": "Louis Vuitton Neverfull: She carries the world. Weighs nothing.",
+        "span": 2,
+        "ratio": "3/4"
+      },
+      {
+        "type": "image",
+        "src": "/media/print/active-recharge-naturally.jpg",
+        "caption": "Active: Recharge naturally",
+        "span": 2,
+        "ratio": "3/4"
+      },
+      {
+        "type": "image",
+        "src": "/media/print/new-balance-look-forward.jpg",
+        "caption": "New Balance: The part you'll look forward to",
+        "span": 2,
+        "ratio": "3/4"
+      },
+      {
+        "type": "image",
+        "src": "/media/print/lv-daily-essentials.jpg",
+        "caption": "Louis Vuitton Neverfull: Daily essentials",
+        "span": 2,
+        "ratio": "1/1"
+      },
+      {
+        "type": "image",
+        "src": "/media/print/mercedes-something-that-flows.jpg",
+        "caption": "Mercedes-Benz CLA: Finally, something that flows",
+        "span": 2,
+        "ratio": "1054/1492"
+      }
+    ]
+  },
+  {
+    "slug": "quippy",
+    "title": "The First Date",
+    "client": "Quippy",
+    "kind": "Spec",
+    "category": "Commercial · AI film",
+    "format": "48s commercial",
+    "role": "Concept, direction, AI film, edit",
+    "featured": true,
+    "color": "#1B6FD1",
+    "cover": "/media/quippy/cover.jpg",
+    "video": "/media/quippy/quippy-first-date.mp4",
+    "summary": "A 48-second film for the app that calls itself the gym for your social life.",
+    "brief": "Quippy helps people practise eight core social situations. Show one of them as a story instead of a feature list.",
+    "insight": "Nobody is nervous about the date. They're nervous about the first thing they'll say.",
+    "idea": "Follow one man from the night before to the table. He rehearses with Quippy, and when the moment comes, the penguin is right there beside him.",
+    "execution": "Live-action look for the story, with Quippy's 2D penguin mascot composited into the real scenes so the brand is part of the film from the first minute.",
+    "gallery": [],
+    "badge": "Real brand · Spec"
+  },
+  {
+    "slug": "veyra",
+    "title": "See the World and Beyond",
+    "client": "Veyra",
+    "kind": "Spec",
+    "category": "Commercial · Brand creation",
+    "format": "56s launch film",
+    "role": "Brand concept, product design, direction, AI film",
+    "featured": true,
+    "color": "#5B2A86",
+    "cover": "/media/veyra/cover.jpg",
+    "video": "/media/veyra/veyra-commercial.mp4",
+    "summary": "A launch film for an eyewear brand I invented from nothing: the name, the logo, the product and the film.",
+    "brief": "Self-set: build a brand from zero and launch it with a film that feels bigger than a product shot.",
+    "insight": "We don't buy eyewear to see better. We buy it to see differently.",
+    "idea": "Show the view before the product. Ocean floors, peaks above the clouds, landscapes that don't exist on Earth. Only at the end do you learn you've been looking through Veyra.",
+    "execution": "Product and logo designed first, then each world generated shot by shot and cut into a single journey that ends on the eyewear.",
+    "gallery": [],
+    "badge": "Original brand · Spec"
+  },
+  {
+    "slug": "ribstix",
+    "title": "RIBSTIX",
+    "client": "RIBSTIX Breadsticks",
+    "kind": "Spec",
+    "category": "Packaging · Concept",
+    "format": "Packaging concept",
+    "role": "Concept, art direction, design",
+    "featured": true,
+    "color": "#B5462A",
+    "cover": "/media/ribstix/cover.jpg",
+    "video": "",
+    "summary": "A transparent box that turns breadsticks into ribs.",
+    "brief": "Make a commodity snack stand out on a crowded shelf without adding cost.",
+    "insight": "The product already has a shape people recognise. It just hasn't been used.",
+    "idea": "Print an anatomy illustration on a clear window so the breadsticks inside become the ribcage. The product completes the design.",
+    "execution": "Packaging system, dieline and product renders built with AI imagery and finished in design software.",
+    "gallery": [],
+    "hidden": true
+  },
+  {
+    "slug": "baba-casino",
+    "title": "Street Talk",
+    "client": "Baba Casino",
+    "kind": "Spec",
+    "category": "UGC · Social",
+    "format": "Native social video",
+    "role": "Concept, direction, edit",
+    "featured": true,
+    "color": "#7A1F2B",
+    "cover": "/media/baba-casino/cover.jpg",
+    "video": "",
+    "summary": "Night-time street interviews built to feel native to the feed.",
+    "brief": "Create social content that doesn't look like an ad.",
+    "insight": "On social, the most trusted voice is a stranger on the street.",
+    "idea": "Street-interview format shot at night: real reactions, fast cuts, made for the scroll.",
+    "execution": "Creator-style direction and platform-native editing.",
+    "gallery": [],
+    "hidden": true
+  },
+  {
+    "slug": "ember-bloom",
+    "title": "Ember Bloom",
+    "client": "Ember Bloom",
+    "kind": "Spec",
+    "category": "Commercial",
+    "format": "30s spot",
+    "role": "Direction",
+    "featured": false,
+    "color": "#A23B1D",
+    "cover": "/media/archive/ember-bloom.jpg",
+    "video": "",
+    "summary": "A 30-second directed spot.",
+    "hidden": true
+  },
+  {
+    "slug": "sunset-formula",
+    "title": "Sunset Formula",
+    "client": "Sunset Formula",
+    "kind": "Spec",
+    "category": "Commercial",
+    "format": "20s film cut",
+    "role": "Direction",
+    "featured": false,
+    "color": "#C2632B",
+    "cover": "/media/archive/sunset-formula.jpg",
+    "video": "",
+    "summary": "A 20-second directed film cut.",
+    "hidden": true
+  },
+  {
+    "slug": "jey-cabal",
+    "title": "Jey Cabal",
+    "client": "Jey Cabal",
+    "kind": "Spec",
+    "category": "3D · Animation",
+    "format": "Game UI & 3D character",
+    "role": "Design, 3D, motion",
+    "featured": false,
+    "color": "#2D4A3E",
+    "cover": "/media/archive/jey-cabal.jpg",
+    "video": "",
+    "summary": "Game interface and 3D character customisation.",
+    "hidden": true
+  },
+  {
+    "slug": "smooth-road",
+    "title": "The Smooth Road",
+    "client": "Automotive",
+    "kind": "Spec",
+    "category": "Print · Poster",
+    "format": "Conceptual car ad",
+    "role": "Concept, art direction",
+    "featured": false,
+    "color": "#C9A227",
+    "cover": "/media/archive/car-ad.jpg",
+    "video": "",
+    "summary": "A yellow sedan glides off cracked ground onto a perfect curve.",
+    "hidden": true
+  },
+  {
+    "slug": "molten",
+    "title": "Molten",
+    "client": "Beverage",
+    "kind": "Spec",
+    "category": "Product · Static ad",
+    "format": "Product static ad",
+    "role": "Art direction",
+    "featured": false,
+    "color": "#D9541E",
+    "cover": "/media/archive/molten-bottle.jpg",
+    "video": "",
+    "summary": "A glass bottle suspended in molten orange haze.",
+    "hidden": true
+  }
+]

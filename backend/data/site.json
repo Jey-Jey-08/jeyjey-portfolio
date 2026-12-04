@@ -1,0 +1,122 @@
+{
+  "name": "Jey Jey",
+  "roles": [
+    "Art Director",
+    "Creative Strategist",
+    "AI Video Director"
+  ],
+  "tagline": "Ideas first. Machines second.",
+  "intro": "I make campaigns, commercials and visuals that people remember, and I direct AI the way you'd direct a crew: with references, a shotlist and a clear point of view.",
+  "showreel": {
+    "video": "/media/vaultleap/vaultleap-global.mp4",
+    "poster": "/media/vaultleap/cover.jpg",
+    "label": "Play film"
+  },
+  "about": {
+    "lead": "Art director and creative strategist working where craft meets AI.",
+    "paragraphs": [
+      "I came up through marketing, graphic art and motion design. Then I spent three years leading creative marketing in Web3, where I built the DePIN_Afri community from the ground up.",
+      "That mix shapes how I work. I think in strategy, design in systems, and can build what I pitch, from the edit suite to the codebase.",
+      "Today AI sits at the centre of my process. Not as a shortcut, but as a crew I direct to make commercials, product films and campaign visuals that look expensive and feel human."
+    ],
+    "facts": [
+      {
+        "label": "Background",
+        "value": "Marketing · Graphic art · Motion design"
+      },
+      {
+        "label": "Web3",
+        "value": "3+ years in creative marketing · Built DePIN_Afri"
+      },
+      {
+        "label": "Crafts",
+        "value": "Art direction · Strategy · AI film · Editing · Code"
+      }
+    ],
+    "tools": [
+      "Claude Code",
+      "Midjourney",
+      "Seedance",
+      "Hailuo",
+      "Nano Banana",
+      "Magnific",
+      "ElevenLabs",
+      "Suno",
+      "Blender",
+      "ComfyUI",
+      "Figma",
+      "CapCut"
+    ]
+  },
+  "process": [
+    {
+      "step": "01",
+      "title": "Find the insight",
+      "text": "Every piece starts with the brief and one human truth. If the idea needs explaining, it isn't ready."
+    },
+    {
+      "step": "02",
+      "title": "Build the world",
+      "text": "Mood boards, references, character and prop design. I lock the look before a single frame is generated."
+    },
+    {
+      "step": "03",
+      "title": "Direct the machine",
+      "text": "Shotlists and prompts written like a director's notes. Many takes, few keepers."
+    },
+    {
+      "step": "04",
+      "title": "Finish like film",
+      "text": "Edit, sound, grade. The AI makes the frames; the craft makes them feel real."
+    }
+  ],
+  "contact": {
+    "email": "jeyjeydepin@gmail.com",
+    "cv": "",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": ""
+      },
+      {
+        "label": "Instagram",
+        "url": ""
+      },
+      {
+        "label": "Behance",
+        "url": ""
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/jey_jey_Japa"
+      }
+    ]
+  },
+  "availability": {
+    "status": "Open to new roles",
+    "location": "Ilorin, Nigeria",
+    "tz": "Africa/Lagos",
+    "tzLabel": "WAT"
+  },
+  "proof": {
+    "quote": "Your opener about your first payment from abroad is exactly why VaultLeap exists.",
+    "by": "Greg Reveret",
+    "title": "CEO, VaultLeap",
+    "url": "https://x.com/GregReveret/status/2113705684273611043",
+    "link": "/work/vaultleap",
+    "stats": [
+      {
+        "value": "2019",
+        "label": "Freelancing since"
+      },
+      {
+        "value": "2021",
+        "label": "First international client"
+      },
+      {
+        "value": "97K",
+        "label": "Views on one print series"
+      }
+    ]
+  }
+}
